@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/madan-mohan-malaviya-university-of-technology-resume-template?ref=github)
 
-![Madan Mohan Malaviya University of Technology Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b50-68bc-77c8-8989-c3cd3c838e7a/1796909149567.webp)
+![Madan Mohan Malaviya University of Technology Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25b50-68bc-77c8-8989-c3cd3c838e7a/1796909181977.webp)
 
 [Download the sample PDF](madan-mohan-malaviya-university-of-technology-resume-template.pdf)
 
